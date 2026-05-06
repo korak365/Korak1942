@@ -1,0 +1,24 @@
+{
+    "title": "Input schema of the Internal Career Page Monitor scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Company career pages or internal career page URLs to start monitoring.",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://example.com/careers"
+                }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of requests that can be made by this crawler per run.",
+            "default": 100
+        }
+    }
+}
